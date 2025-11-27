@@ -1,0 +1,7 @@
+Host nrksolusi
+  Hostname github.com
+  User git
+  AddKeysToAgent yes
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/id_nrksolusi
+  IdentitiesOnly yes

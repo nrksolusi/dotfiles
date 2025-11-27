@@ -1,0 +1,6 @@
+[user]
+  name = nrksolusi
+  email = whoseyourdd@proton.me
+
+[includeIf "gitdit:~/Repositories/nrksolusi"]
+  path = .gitconfig-nrksolusi
