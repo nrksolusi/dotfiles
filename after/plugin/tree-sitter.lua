@@ -1,0 +1,20 @@
+local ts = require("nvim-treesitter")
+ts.setup()
+ts.install({
+  "lua",
+  "vim",
+  "vimdoc",
+  "javascript",
+  "typescript",
+  "python",
+  "rust",
+  "go",
+  "html",
+  "css",
+  "json",
+  "yaml",
+  "markdown",
+  "bash",
+  "c",
+  "cpp",
+})
